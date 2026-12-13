@@ -1,0 +1,10 @@
+qOS: Linux 6.6.159+ (#1 SMP Thu Oct 22 03:07:54 UTC 2026)
+Processor: x86_64
+Physical Cores: 1, Logical Cores: 2
+Total RAM: 12.67 GB
+Python: 3.13.18
+scikit-learn: 1.6.1
+pandas: 2.2.3
+numpy: 2.4.6
+codecarbon: 3.3.3
+psutil: 5.9.5
